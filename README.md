@@ -2,7 +2,7 @@
 
 # 🦆 Duck Pop — Phygital 3D Collectibles & NFC Platform
 
-www.duckpop.com.br
+# www.duckpop.com.br
 
 **3D-Printed Collectibles Authenticated via NFC with Interactive 3D Viewer & Digital Shelf**  
 *Plataforma Phygital de Colecionáveis 3D com Chip NFC, Visualizador 3D Interativo e Estante Digital*
